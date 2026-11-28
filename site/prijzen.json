@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28T13:11:10.379Z",
+ "bijgewerkt": "2026-11-28T21:00:29.658Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 149,
  "gerechten": [
@@ -78,7 +78,8 @@
    "naam": "Brandermayonaise",
    "categorie": "🍯 SAUZEN",
    "prijs": 1.1,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebe63a3a6e_11_brandermayo.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebe63a3a6e_11_brandermayo.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "314",

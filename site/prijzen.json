@@ -1,67 +1,67 @@
 {
- "bijgewerkt": "2026-11-30T01:59:43.600Z",
+ "bijgewerkt": "2026-12-01T02:28:26.770Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 149,
+ "aantal": 150,
  "gerechten": [
   {
    "id": "168",
-   "naam": "PATAT MIDDEL",
+   "naam": "Patat middel",
    "categorie": "Patat",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef09e77a5f_Gemini_Generated_Image_8bppmn8bppmn8bpp.png-c.webp"
   },
   {
    "id": "169",
-   "naam": "PATAT GROOT",
+   "naam": "Patat groot",
    "categorie": "Patat",
    "prijs": 3.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0a867872_Gemini_Generated_Image_flcfj5flcfj5flcf.png-c.webp"
   },
   {
    "id": "170",
-   "naam": "GEZINSZAK PATAT",
+   "naam": "Gezinszak",
    "categorie": "Patat",
    "prijs": 8.25,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0b61e8fe_Gemini_Generated_Image_flcfj5flcfj5flcf.png-c.webp"
   },
   {
    "id": "175",
-   "naam": "VLEESKROKET",
+   "naam": "Vleeskroket",
    "categorie": "Snacks",
    "prijs": 2.2,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328c6aebd56_Ad_van_Geloven_Draadjesvleeskroket_3950_300dpi_2000x1333px_K_NR-10110.png-c.webp"
   },
   {
    "id": "179",
-   "naam": "FRIKANDEL",
+   "naam": "Frikandel",
    "categorie": "Snacks",
    "prijs": 2.2,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328fb998e62_Van_Liesout_Bikfrik_1010_300dpi_2000x1333px_K_NR-10100.png-c.webp"
   },
   {
    "id": "180",
-   "naam": "FRIKANDEL SPECIAAL",
+   "naam": "Frikandel Speciaal",
    "categorie": "Snacks",
    "prijs": 3,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f31ed75cbd_Gemini_Generated_Image_80s67l80s67l80s6.png-c.webp"
   },
   {
    "id": "181",
-   "naam": "XXL FRIKANDEL",
+   "naam": "XXL Frikandel",
    "categorie": "Snacks",
    "prijs": 4.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef40bc206f_XXL_frikandel_other_hi_res_no_badge.png-c.webp"
   },
   {
    "id": "182",
-   "naam": "XXL FRIKANDEL SPECIAAL",
+   "naam": "XXL Frikandel Speciaal",
    "categorie": "Snacks",
    "prijs": 5.25,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f33ae81799_Gemini_Generated_Image_5v8r635v8r635v8r.png-c.webp"
   },
   {
    "id": "183",
-   "naam": "BAMISCHIJF",
+   "naam": "Bamischijf",
    "categorie": "Snacks",
    "prijs": 2.85,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef26c2e584_large.png-c.webp"
@@ -69,21 +69,21 @@
   {
    "id": "273",
    "naam": "Fritessaus",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebe3aa7cae_fritessaus-png.png-c.webp"
   },
   {
    "id": "274",
    "naam": "Brandermayonaise",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebe63a3a6e_11_brandermayo.png-c.webp",
    "uitverkocht": true
   },
   {
    "id": "314",
-   "naam": "CATAMARAN",
+   "naam": "Catamaran",
    "categorie": "Loaded plates",
    "prijs": 7.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a20fa0202f_Ontwerp_zonder_titel_(27).png-c.webp"
@@ -91,381 +91,381 @@
   {
    "id": "494",
    "naam": "Joppiesaus",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebf6009012_joppiesaus-png.png-c.webp"
   },
   {
    "id": "495",
-   "naam": "Speciaal met currysaus",
-   "categorie": "🍯 SAUZEN",
+   "naam": "Speciaal met Currysaus",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebf73f276c_speciaal-met-ui-png.png-c.webp"
   },
   {
    "id": "496",
    "naam": "Oorlogsaus",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebf83e9952_oorlog-met-ui-png.png-c.webp"
   },
   {
    "id": "497",
    "naam": "Satésaus",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebfea75321_satesaus-png.png-c.webp"
   },
   {
    "id": "611",
-   "naam": "SOUFLESSE KAAS",
+   "naam": "Souflesse Kaas",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328ce30c48e_Souflesse_Kaas_1065_300dpi_2000x1333px_K_NR-10137.png-c.webp"
   },
   {
    "id": "698",
-   "naam": "KINDERBOX",
+   "naam": "Kinderbox",
    "categorie": "Kinderbox",
    "prijs": 6.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a51f2cf872_Ontwerp_zonder_titel_(44).png-c.webp"
   },
   {
    "id": "699",
-   "naam": "TWISTER FRIES",
+   "naam": "Twister Fries",
    "categorie": "Patat",
    "prijs": 3.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698da1b83e5c2_Gemini_Generated_Image_38flo438flo438fl.png-c.webp"
   },
   {
    "id": "700",
-   "naam": "AARDAPPELSCHIJFJES",
+   "naam": "Aardappelschijfjes",
    "categorie": "Patat",
    "prijs": 3.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698da24547a45_Gemini_Generated_Image_bodz00bodz00bodz.png-c.webp"
   },
   {
    "id": "701",
-   "naam": "KIPNUGGETS",
-   "categorie": "Snack'n Share",
+   "naam": "Kipnuggets",
+   "categorie": "Bites",
    "prijs": 5.5,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f27ab88cd4_Ontwerp_zonder_titel_(54).png-c.webp"
   },
   {
    "id": "702",
-   "naam": "ONION RINGS",
-   "categorie": "Snack'n Share",
+   "naam": "Onion Rings",
+   "categorie": "Bites",
    "prijs": 3.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f26344caba_Gemini_Generated_Image_rs7fs0rs7fs0rs7f.png-c.webp"
   },
   {
    "id": "705",
-   "naam": "BITTERBALLEN",
-   "categorie": "Snack'n Share",
+   "naam": "Bitterballen",
+   "categorie": "Bites",
    "prijs": 4.2,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f2795de093_Ontwerp_zonder_titel_(55).png-c.webp"
   },
   {
    "id": "707",
-   "naam": "KALFSVLEES CROQUET",
+   "naam": "Kalfsvlees Croquet",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328e35ce70f_Van_Dobben_Kalfsvlees_corquet_24010_300dpi_2000x1333px_K_NR-10212.png-c.webp"
   },
   {
    "id": "708",
-   "naam": "KIPSATÉ CROQUET",
+   "naam": "Kipsaté Croquet",
    "categorie": "Snacks",
    "prijs": 2.75
   },
   {
    "id": "710",
-   "naam": "DRAADJESVLEES CROQUET",
+   "naam": "Draadjesvlees Croquet",
    "categorie": "Snacks",
    "prijs": 2.75
   },
   {
    "id": "711",
-   "naam": "NASISCHIJF",
+   "naam": "Nasischijf",
    "categorie": "Snacks",
    "prijs": 2.85,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef27f72a99_large_(1).png-c.webp"
   },
   {
    "id": "712",
-   "naam": "KIPKORN",
+   "naam": "Kipkorn",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef2a258ce8_Mora-Kipkorn_Zonder-BG_other_hi_res_no_badge.png-c.webp"
   },
   {
    "id": "713",
-   "naam": "SHOARMAROL",
+   "naam": "Shoarmarol",
    "categorie": "Snacks",
    "prijs": 3.25,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef2c321239_large_(2).png-c.webp"
   },
   {
    "id": "716",
-   "naam": "MEXICANO",
+   "naam": "Mexicano",
    "categorie": "Snacks",
    "prijs": 3.25,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef32b21006_Ontwerp_zonder_titel.png-c.webp"
   },
   {
    "id": "717",
-   "naam": "BEREHAP",
+   "naam": "Berehap",
    "categorie": "Snacks",
    "prijs": 4.25,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef391e00ef_Ontwerp_zonder_titel_(2).png-c.webp"
   },
   {
    "id": "719",
-   "naam": "PIKANTO",
+   "naam": "Pikanto",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef3573c5af_Mora-Picanto_Zonder-BG_other_hi_res_no_badge.png-c.webp"
   },
   {
    "id": "723",
-   "naam": "LOEMPIA",
+   "naam": "Loempia",
    "categorie": "Snacks",
    "prijs": 4.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef3d29ce7f_Ontwerp_zonder_titel_(1).png-c.webp"
   },
   {
    "id": "724",
-   "naam": "LOEMPIA SPECIAAL",
+   "naam": "Loempia Speciaal",
    "categorie": "Snacks",
    "prijs": 5.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69935ff9d70d2_Ontwerp_zonder_titel_(61).png-c.webp"
   },
   {
    "id": "726",
-   "naam": "PITTIGE BAMISCHIJF",
+   "naam": "Pittige Bamischijf",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a32915c4304c_Ontwerp_zonder_titel_(19).png-c.webp"
   },
   {
    "id": "727",
-   "naam": "PITTIGE NASISCHIJF",
+   "naam": "Pittige Nasischijf",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a32921910869_Ontwerp_zonder_titel_(20).png-c.webp"
   },
   {
    "id": "728",
-   "naam": "VEGETARISCHE CROQUET",
+   "naam": "Vegetarische Croquet",
    "categorie": "Snacks",
    "prijs": 2.75
   },
   {
    "id": "749",
-   "naam": "SATAY",
-   "categorie": "Belegde broodjes",
+   "naam": "Satay",
+   "categorie": "Subs",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac65658e8644_satay.png-c.webp"
   },
   {
    "id": "766",
-   "naam": "COCA-COLA",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Original Taste",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f532f91d75_ecom-coca-cola-regular-330ml-blik.png-c.webp"
   },
   {
    "id": "767",
-   "naam": "COCA-COLA ZERO",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Zero Sugar",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f52938f121_ecom-coca-cola-zero-sugar-330ml-blik.png-c.webp"
   },
   {
    "id": "768",
-   "naam": "COCA-COLA ZERO CHERRY",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Zero Sugar Cherry",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f544293338_coca-cola-zero-sugar-cherry-e-commerce-330ml.png-c.webp"
   },
   {
    "id": "769",
-   "naam": "COCA-COLA CHERRY",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Cherry",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f536578cd5_coca-cola-cherry-e-commerce-330ml.png-c.webp"
   },
   {
    "id": "770",
-   "naam": "FANTA ORANGE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fanta Orange",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f5465f1b30_ren2308-00157_shop_fzo_canslk_330ml_ned_fr_d_closed_5000112659566_568.png-c.webp"
   },
   {
    "id": "771",
-   "naam": "FANTA ORANGE ZERO SUGAR",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fanta Orange Zero Sugar",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f538ceba5d_ren2308-00157_shop_fzo_canslk_330ml_ned_fr_d_closed_5000112659566_568.png-c.webp"
   },
   {
    "id": "772",
-   "naam": "FANTA LEMON ZERO SUGAR",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fanta Lemon Zero Sugar",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f53b916dd1_ren2309-00540_shop_fzl_canslk_330ml_ned_fr_d_closed_5000112659573_751.png-c.webp"
   },
   {
    "id": "773",
-   "naam": "FANTA CASSIS",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fanta Cassis",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f5396e4533_ren2309-00539_shop_fc_canslk_330ml_ned_fr_d_closed_5000112659610_114.png-c.webp"
   },
   {
    "id": "774",
-   "naam": "FUZE TEA BLACK TEA",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fuze Tea Sparkling Lemon",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f53d6f036d_ren2102-00312_shop_6325636_fusl_330ml_canslk_fr_bel_d_5449000297549.png-c.webp"
   },
   {
    "id": "775",
-   "naam": "FUZE TEA GREEN TEA",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fuze Tea Green Tea",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f53c7ec9a9_ren2107-00150_shop_6470016_fugt_330ml_canslk_fr_ned_d_5449000303004.png-c.webp"
   },
   {
    "id": "776",
-   "naam": "FUZE TEA PEACH HIBISCUS",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fuze Tea Peach Hibiscus",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f53e092654_ren2103-00198_shop_6340024_fuph_330ml_canslk_fr_bel_d_5449000236890.png-c.webp"
   },
   {
    "id": "777",
-   "naam": "FUZE TEA GREEN TEA MANGO CHAMOMILE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fuze Tea Mango Chamomile",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f53e83e5af_ren2103-00196_shop_6339889_fumc_330ml_canslk_fr_bel_d_5449000236258.png-c.webp"
   },
   {
    "id": "779",
-   "naam": "FERNANDES SUPER PINEAPPLE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fernandes Super Pineapple",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f5403bd115_2240742-fernandes-sp-330ml-can-sleek-shoptimised.png-c.webp"
   },
   {
    "id": "780",
-   "naam": "FERNANDES CHERRY BOUQUET",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fernandes Cherry Bouquet",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f540e08b4b_2240742-fernandes-cb-330ml-can-sleek-shoptimised.png-c.webp"
   },
   {
    "id": "781",
-   "naam": "FERNANDES RED GRAPE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fernandes Red Grape",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f541670dd8_2240742-fernandes-rg-330ml-can-sleek-shoptimised.png-c.webp"
   },
   {
    "id": "782",
-   "naam": "CHAUDFONTAINE SPARKLING",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Chaudfontaine Sparkling",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f54b107a9b_ren2009-00102_shop_6180914_chs_500ml_lbl_fr_bel_d_con_5449000111715.png-c.webp"
   },
   {
    "id": "783",
-   "naam": "CHAUDFONTAINE STILL",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Chaudfontaine Still",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f54b948f02_ren2009-00095_shop_6179897_chst_500ml_lbl_fr_bel_d_con_5449000111678.png-c.webp"
   },
   {
    "id": "784",
-   "naam": "CAPRI-SUN ORANGE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Capri-Sun Orange",
+   "categorie": "Dranken",
    "prijs": 1.5,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/682f55441fc74_capri-sun-orange.png-c.webp"
   },
   {
    "id": "799",
-   "naam": "HOTWINGS",
-   "categorie": "Snack'n Share",
+   "naam": "Hotwings",
+   "categorie": "Bites",
    "prijs": 3.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/68277fa1993da_518-Family-Chicken-Hotwings-Crispy-2x25kg.png-c.webp"
   },
   {
    "id": "810",
    "naam": "Appelmoes",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6839c45d5bfef_appelmoes-png.png-c.webp"
   },
   {
    "id": "811",
    "naam": "Currysaus",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6839c498d94f4_curry-png.png-c.webp"
   },
   {
    "id": "812",
-   "naam": "Speciaal met ketchup",
-   "categorie": "🍯 SAUZEN",
+   "naam": "Speciaal met Ketchup",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6839c501dd86e_speciaal-met-ketchup-en-ui-png.png-c.webp"
   },
   {
    "id": "813",
    "naam": "Ketchup",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6839c5416f44f_tomaten-ketchup-png.png-c.webp"
   },
   {
    "id": "814",
    "naam": "Warme Cheddarsaus",
-   "categorie": "🍯 SAUZEN",
+   "categorie": "Sauzen",
    "prijs": 1.1,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6839c59e85639_creamy-cheese-style-png.png-c.webp"
   },
   {
    "id": "824",
-   "naam": "CHILI CHEESE NUGGETS",
-   "categorie": "Snack'n Share",
+   "naam": "Chili Cheese Nuggets",
+   "categorie": "Bites",
    "prijs": 3.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f264e64d23_Gemini_Generated_Image_1ln7ie1ln7ie1ln7.png-c.webp"
   },
   {
    "id": "826",
-   "naam": "MAC'N'CHEESE BITES",
-   "categorie": "Snack'n Share",
+   "naam": "Mac & Cheese Bites",
+   "categorie": "Bites",
    "prijs": 3.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/68723afa43d4d_mac-n-cheese-bites-e2-1200x1200-crop.png-c.webp"
   },
   {
    "id": "844",
-   "naam": "CHICKEN BITES",
-   "categorie": "Snack'n Share",
+   "naam": "Chicken Bites",
+   "categorie": "Bites",
    "prijs": 5.45,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69173d5142130_Afbeelding_van_WhatsApp_op_2025-11-14_om_15.png-c.webp"
   },
   {
    "id": "846",
-   "naam": "ORIGINAL SMASH BURGER",
+   "naam": "Original Smash",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad5d7ec9_smash-stacks-sitedish.png-c.webp"
   },
   {
    "id": "848",
-   "naam": "ASIAN BBQ FRIES",
+   "naam": "Asian BBQ Fries",
    "categorie": "Loaded fries",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed6f4823fc_saus-asian-bbq-fries.png-c.webp",
@@ -479,49 +479,49 @@
   },
   {
    "id": "850",
-   "naam": "VEGAN SMASH BURGER",
+   "naam": "Vegan Smash Burger",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1cbe33595_Gemini_Generated_Image_p7jh0mp7jh0mp7jh.png-c.webp"
   },
   {
    "id": "855",
-   "naam": "SCHNITZEL WARME SAUS",
+   "naam": "Schnitzel Warme Saus",
    "categorie": "Loaded plates",
    "prijs": 14.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a217251579_Ontwerp_zonder_titel_(30).png-c.webp"
   },
   {
    "id": "856",
-   "naam": "SCHNITZEL BUITENGOOIER",
+   "naam": "Schnitzel Buitengooier",
    "categorie": "Loaded plates",
    "prijs": 14.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a212857a9b_Ontwerp_zonder_titel_(25).png-c.webp"
   },
   {
    "id": "857",
-   "naam": "HOUTHAKKERSCHNITZEL",
+   "naam": "Houthakkerschnitzel",
    "categorie": "Loaded plates",
    "prijs": 14.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a211e845df_Ontwerp_zonder_titel_(26).png-c.webp"
   },
   {
    "id": "858",
-   "naam": "JALAPENO CRUNCH SMASH",
+   "naam": "Jalapeño Crunch Smash",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad713423_jalapeno-crunch-stacks-sitedish.png-c.webp"
   },
   {
    "id": "859",
-   "naam": "JOPPIE BACON SMASH",
+   "naam": "Joppie Bacon Smash",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad6700c8_joppie-bacon-stacks-sitedish.png-c.webp"
   },
   {
    "id": "860",
-   "naam": "SJIEK DE FRITES",
+   "naam": "Sjiek de Frites",
    "categorie": "Loaded fries",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed72855b48_saus-sjiek-de-frites.png-c.webp",
@@ -535,7 +535,7 @@
   },
   {
    "id": "861",
-   "naam": "THE ORIGINAL",
+   "naam": "The Original",
    "categorie": "Loaded fries",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed747bc411_saus-the-original.png-c.webp",
@@ -549,7 +549,7 @@
   },
   {
    "id": "863",
-   "naam": "LOADED ONION RINGS CHEESY JALAPEÑO",
+   "naam": "Loaded Onion Rings Cheesy Jalapeño",
    "categorie": "Loaded onion rings",
    "prijs": 7.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6989f2a7156d3_Ontwerp_zonder_titel_(22).png-c.webp",
@@ -563,7 +563,7 @@
   },
   {
    "id": "864",
-   "naam": "LOADED ONION RINGS TURKEY B.L.T.",
+   "naam": "Loaded Onion Rings Turkey BLT",
    "categorie": "Loaded onion rings",
    "prijs": 7.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6989f36605207_Ontwerp_zonder_titel_(23).png-c.webp",
@@ -577,7 +577,7 @@
   },
   {
    "id": "865",
-   "naam": "LOADED ONION RINGS KOREAN BBQ KIMCHI",
+   "naam": "Loaded Onion Rings Korean BBQ Kimchi",
    "categorie": "Loaded onion rings",
    "prijs": 7.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6989f3c2dfb8e_Ontwerp_zonder_titel_(24).png-c.webp",
@@ -591,7 +591,7 @@
   },
   {
    "id": "868",
-   "naam": "JALAPEÑO CRUNCHY CHICKEN",
+   "naam": "Jalapeño Crunchy Chicken",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1fd4354ba_Ontwerp_zonder_titel_(17).png-c.webp",
@@ -605,7 +605,7 @@
   },
   {
    "id": "869",
-   "naam": "PEPPER CHICKEN",
+   "naam": "Pepper Chicken",
    "categorie": "Burgers",
    "prijs": 10.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b2107a6b2d_Ontwerp_zonder_titel_(18).png-c.webp",
@@ -619,21 +619,21 @@
   },
   {
    "id": "870",
-   "naam": "MONSTER ENERGY",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Monster Energy Original",
+   "categorie": "Dranken",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698deb1860f67_default.png-c.webp"
   },
   {
    "id": "871",
-   "naam": "MONSTER ENERGY MANGO LOCO",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Juiced Monster Mango Loco",
+   "categorie": "Dranken",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698deb2fdfad5_default_(1).png-c.webp"
   },
   {
    "id": "872",
-   "naam": "CRISPY KIMCHI DELUXE",
+   "naam": "Crispy Kimchi Deluxe",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698df1cf7524d_Gemini_Generated_Image_r2mb4nr2mb4nr2mb.png-c.webp",
@@ -647,35 +647,35 @@
   },
   {
    "id": "873",
-   "naam": "VEGAN GREEN CRUNCH BURGER",
+   "naam": "Vegan Green Crunch Burger",
    "categorie": "Burgers",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698dfa2e1e483_Gemini_Generated_Image_xkwoggxkwoggxkwo.png-c.webp"
   },
   {
    "id": "874",
-   "naam": "MAC SMASH STACKER",
+   "naam": "Mac Smash Stacker",
    "categorie": "Burgers",
    "prijs": 10.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0dc804d4_Gemini_Generated_Image_te1kwvte1kwvte1k.png-c.webp"
   },
   {
    "id": "875",
-   "naam": "NEW YORK STYLE CHOPPED CHEESE",
-   "categorie": "Belegde broodjes",
+   "naam": "Chopped Cheese",
+   "categorie": "Subs",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac655f807d95_chopped-cheese.png-c.webp"
   },
   {
    "id": "877",
-   "naam": "MONSTER ENERGY WHITE ULTRA",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Monster Energy Ultra",
+   "categorie": "Dranken",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/699362a72956a_default_(2).png-c.webp"
   },
   {
    "id": "879",
-   "naam": "KAAS KIPKORN",
+   "naam": "Kaas Kipkorn",
    "categorie": "Snacks",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69935e38b615d_Ontwerp_zonder_titel_(60).png-c.webp",
@@ -689,55 +689,49 @@
   },
   {
    "id": "890",
-   "naam": "AMERICAN COOKIE CLASSIC",
-   "categorie": "IJs & Shakes",
+   "naam": "American Cookie Classic",
+   "categorie": "IJs en shakes",
    "prijs": 4.95,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp"
   },
   {
    "id": "891",
-   "naam": "AMERICAN COOKIE DOUBLE CHOCOLATE",
-   "categorie": "IJs & Shakes",
+   "naam": "American Cookie Double Chocolate",
+   "categorie": "IJs en shakes",
    "prijs": 4.95,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp"
   },
   {
    "id": "892",
-   "naam": "SUNDAE",
-   "categorie": "IJs & Shakes",
+   "naam": "Sundae",
+   "categorie": "IJs en shakes",
    "prijs": 3.95,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp"
   },
   {
    "id": "895",
-   "naam": "MILKSHAKE KLEIN",
-   "categorie": "IJs & Shakes",
+   "naam": "Milkshake klein",
+   "categorie": "IJs en shakes",
    "prijs": 3.25,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp"
   },
   {
    "id": "896",
-   "naam": "MILKSHAKE MIDDEL",
-   "categorie": "IJs & Shakes",
+   "naam": "Milkshake middel",
+   "categorie": "IJs en shakes",
    "prijs": 4.25,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp"
   },
   {
    "id": "897",
-   "naam": "MILKSHAKE GROOT",
-   "categorie": "IJs & Shakes",
+   "naam": "Milkshake groot",
+   "categorie": "IJs en shakes",
    "prijs": 4.95,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp"
   },
   {
    "id": "901",
-   "naam": "DIRTY FRIES SMASH",
+   "naam": "Dirty Fries Smash",
    "categorie": "Loaded fries",
    "prijs": 12.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed764e47b3_saus-dirty-fries-smash.png-c.webp",
@@ -751,84 +745,84 @@
   },
   {
    "id": "902",
-   "naam": "PASTRAMI CHEESE STEAK",
-   "categorie": "Belegde broodjes",
+   "naam": "Pastrami Cheese Steak",
+   "categorie": "Subs",
    "prijs": 12.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac6562aea150_pastrami-cheese-steak.png-c.webp"
   },
   {
    "id": "903",
-   "naam": "VEGAN BORREL BOX",
-   "categorie": "Snack'n Share",
+   "naam": "Vegan Borrel Box",
+   "categorie": "Bites",
    "prijs": 5.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a09a85740d9f_GRO_Vegan_Borrel_Box.png-c.webp"
   },
   {
    "id": "904",
-   "naam": "PICKLED SUNRISE",
+   "naam": "Pickled Sunrise",
    "categorie": "Burgers",
    "prijs": 10.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a09ab42b35dc_Pickled_Sunrise_-_hero_v3.png-c.webp"
   },
   {
    "id": "907",
-   "naam": "RED BULL ENERGY",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Red Bull Energy Drink",
+   "categorie": "Dranken",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a117850a6a15_default.png-c.webp"
   },
   {
    "id": "908",
-   "naam": "ELITE MINISNACK XL",
-   "categorie": "Snack'n Share",
+   "naam": "Elite Minisnack XL",
+   "categorie": "Bites",
    "prijs": 6.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a11799ddd0f8_large_(1).png-c.webp"
   },
   {
    "id": "909",
-   "naam": "LOEMPIDEL",
+   "naam": "Loempidel",
    "categorie": "Snacks",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a3290ec95459_Ontwerp_zonder_titel_(17).png-c.webp"
   },
   {
    "id": "910",
-   "naam": "COCA-COLA VANILLE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Vanilla",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a2bd056ceb5e_coca-cola-vanille-ecom-330ml.png-c.webp"
   },
   {
    "id": "911",
-   "naam": "COCA-COLA ZERO SUGAR ZERO CAFFEINE",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Zero Sugar Zero Caffeine",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a2bd0ad14387_coca-cola-zero-zero.png-c.webp"
   },
   {
    "id": "912",
-   "naam": "FERNANDES GREEN PUNCH",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fernandes Green Punch",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a2bd153325b2_2240742-fernandes-gp-330ml-can-sleek-shoptimised.png-c.webp"
   },
   {
    "id": "914",
-   "naam": "SOUFLESSE PIKANTE KAAS",
+   "naam": "Souflesse Pikante Kaas",
    "categorie": "Snacks",
    "prijs": 2.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328dab629e5_Souflesse_Pikante_kaas_1093_300dpi_2000x1333px_K_NR-10140.png-c.webp"
   },
   {
    "id": "915",
-   "naam": "FANTA EXOTIC ZERO SUGAR",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fanta Exotic Zero Sugar",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33b3adcb507_op-fanta-exotic-zero-sugar-330ml.png-c.webp"
   },
   {
    "id": "917",
-   "naam": "THE TURKEY DOG",
+   "naam": "The Turkey Dog",
    "categorie": "Hotdogs",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33ff0d6269c_Ontwerp_zonder_titel_(21).png-c.webp",
@@ -842,7 +836,7 @@
   },
   {
    "id": "918",
-   "naam": "THE KOREAN DOG",
+   "naam": "The Korean Dog",
    "categorie": "Hotdogs",
    "prijs": 8.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33fefe19add_Ontwerp_zonder_titel_(22).png-c.webp",
@@ -856,25 +850,24 @@
   },
   {
    "id": "924",
-   "naam": "DYNAMITE",
+   "naam": "Dynamite",
    "categorie": "Snacks",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a451c58e790c_Ontwerp_zonder_titel_(18).png-c.webp"
   },
   {
    "id": "925",
-   "naam": "FANTA STRAWBERRY KIWI",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Fanta Strawberry Kiwi",
+   "categorie": "Dranken",
    "prijs": 2.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a65ec4224640_ren-2511-00141_shop_fanta_330ml_front_dry_closed_5000112694130_459.png-c.webp"
   },
   {
    "id": "926",
-   "naam": "MILKSHAKE DELUXE KLEIN",
-   "categorie": "IJs & Shakes",
+   "naam": "Milkshake Deluxe klein",
+   "categorie": "IJs en shakes",
    "prijs": 3.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "uitverkocht": true,
    "actie": {
     "label": "1 kopen, 1 met 50% korting.",
     "kort": "2e halve prijs",
@@ -885,11 +878,10 @@
   },
   {
    "id": "927",
-   "naam": "MILKSHAKE DELUXE MIDDEL",
-   "categorie": "IJs & Shakes",
+   "naam": "Milkshake Deluxe middel",
+   "categorie": "IJs en shakes",
    "prijs": 4.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "uitverkocht": true,
    "actie": {
     "label": "1 kopen, 1 met 50% korting.",
     "kort": "2e halve prijs",
@@ -900,11 +892,10 @@
   },
   {
    "id": "928",
-   "naam": "MILKSHAKE DELUXE GROOT",
-   "categorie": "IJs & Shakes",
+   "naam": "Milkshake Deluxe groot",
+   "categorie": "IJs en shakes",
    "prijs": 5.75,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "uitverkocht": true,
    "actie": {
     "label": "1 kopen, 1 met 50% korting.",
     "kort": "2e halve prijs",
@@ -915,203 +906,198 @@
   },
   {
    "id": "929",
-   "naam": "VEGAN KIPKORN",
+   "naam": "Vegan Kipkorn",
    "categorie": "Snacks",
    "prijs": 2.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7d8ab49e92b_Product_fotografie_Mora_Kipkorn_9103_300dpi_1080x1080px_K_NR-10411.png-c.webp"
   },
   {
    "id": "930",
-   "naam": "SUNDAE MET NUTELLA®",
-   "categorie": "IJs & Shakes",
+   "naam": "Sundae met Nutella®",
+   "categorie": "IJs en shakes",
    "prijs": 4.5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp"
   },
   {
    "id": "932",
-   "naam": "COCA-COLA CREAMY VANILLA",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Creamy Vanilla",
+   "categorie": "Dranken",
    "prijs": 2.15,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ab52bb5608cb_coca-cola-creamy-vanilla_blik_250ml_shop.png-c.webp"
   },
   {
    "id": "933",
-   "naam": "COCA-COLA ZERO SUGAR CREAMY VANILLA",
-   "categorie": "🥤 FRISDRANK",
+   "naam": "Coca-Cola Zero Sugar Creamy Vanilla",
+   "categorie": "Dranken",
    "prijs": 2.15,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ab52bc34539c_coca-cola_zero_sugar_creamy-vanilla-blik_250ml_shop.png-c.webp"
   },
   {
    "id": "934",
-   "naam": "CROQUET BURGER",
+   "naam": "Croquet Burger",
    "categorie": "Burgers",
    "prijs": 6.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6abfaae59ffe9_ChatGPT-afbeelding_2_okt_2026,_14_27_18.png-c.webp"
   },
   {
    "id": "935",
-   "naam": "TORI KATSU SUB SANDO",
-   "categorie": "Belegde broodjes",
+   "naam": "Tori Katsu Sub Sando",
+   "categorie": "Subs",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac66f8f071d6_tori-katsu-sub-sando.png-c.webp"
   },
   {
    "id": "936",
-   "naam": "KOREAN CORN RIBS (6)",
-   "categorie": "Snack'n Share",
+   "naam": "Korean Corn Ribs",
+   "categorie": "Bites",
    "prijs": 5.5,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6aca4804bfdec_korean-corn-ribs.png-c.webp"
   },
   {
    "id": "939",
-   "naam": "CAJUN MUSHROOM BITES (6)",
-   "categorie": "Snack'n Share",
+   "naam": "Cajun Mushroom Bites",
+   "categorie": "Bites",
    "prijs": 5.5,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acb930848c4a_cajun-mushroom-bites.png-c.webp"
   },
   {
    "id": "940",
-   "naam": "OESTERZWAM BITTERBALLEN (6)",
-   "categorie": "Snack'n Share",
+   "naam": "Oesterzwam Bitterballen",
+   "categorie": "Bites",
    "prijs": 5.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acb9eabd66fc_oesterzwam-bitterballen.png-c.webp"
   },
   {
    "id": "941",
-   "naam": "RAZZLE",
-   "categorie": "IJs & Shakes",
+   "naam": "Razzle",
+   "categorie": "IJs en shakes",
    "prijs": 4.95,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp"
   },
   {
    "id": "942",
-   "naam": "BEKER IJS KLEIN",
-   "categorie": "IJs & Shakes",
+   "naam": "Beker IJs klein",
+   "categorie": "IJs en shakes",
    "prijs": 4.45,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp"
   },
   {
    "id": "943",
-   "naam": "BEKER IJS MIDDEL",
-   "categorie": "IJs & Shakes",
+   "naam": "Beker IJs middel",
+   "categorie": "IJs en shakes",
    "prijs": 5.45,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp"
   },
   {
    "id": "944",
-   "naam": "BEKER IJS GROOT",
-   "categorie": "IJs & Shakes",
+   "naam": "Beker IJs groot",
+   "categorie": "IJs en shakes",
    "prijs": 6.45,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp"
   },
   {
    "id": "945",
-   "naam": "PATAT KLEIN",
+   "naam": "Patat klein",
    "categorie": "Patat",
    "prijs": 2.6
   },
   {
    "id": "946",
-   "naam": "PATAT SPECIAAL",
+   "naam": "Patat Speciaal",
    "categorie": "Patat",
    "prijs": 3.6
   },
   {
    "id": "947",
-   "naam": "PATAT OORLOG",
+   "naam": "Patat Oorlog",
    "categorie": "Patat",
    "prijs": 3.6
   },
   {
    "id": "948",
-   "naam": "CHICKEN STRIPS",
-   "categorie": "Snack'n Share",
+   "naam": "Chicken Strips",
+   "categorie": "Bites",
    "prijs": 4.6
   },
   {
    "id": "949",
-   "naam": "SNACKBAR!",
+   "naam": "Snackbar!",
    "categorie": "Snacks",
    "prijs": 14.95
   },
   {
    "id": "950",
-   "naam": "BUCKET FAMILY",
-   "categorie": "Snack'n Share",
+   "naam": "Bucket Family",
+   "categorie": "Bites",
    "prijs": 20.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dec990e08_bucket-family-sitedish.png-c.webp"
   },
   {
    "id": "951",
-   "naam": "BUCKET HOT & SPICY",
-   "categorie": "Snack'n Share",
+   "naam": "Bucket Hot & Spicy",
+   "categorie": "Bites",
    "prijs": 23.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dac4891af_bucket-hot-spicy-sitedish.png-c.webp"
   },
   {
    "id": "952",
-   "naam": "BUCKET BONELESS",
-   "categorie": "Snack'n Share",
+   "naam": "Bucket Boneless",
+   "categorie": "Bites",
    "prijs": 23.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad48c36c_bucket-boneless-sitedish.png-c.webp"
   },
   {
    "id": "953",
-   "naam": "BUCKET HOTWINGS",
-   "categorie": "Snack'n Share",
+   "naam": "Bucket Hotwings",
+   "categorie": "Bites",
    "prijs": 18.65,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad4ecc3e_bucket-hotwings-sitedish.png-c.webp"
   },
   {
    "id": "954",
-   "naam": "BUCKET STRIPS",
-   "categorie": "Snack'n Share",
+   "naam": "Bucket Strips",
+   "categorie": "Bites",
    "prijs": 21.2,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad5581f0_bucket-strips-sitedish.png-c.webp"
   },
   {
    "id": "955",
-   "naam": "FRIED CHICKEN",
-   "categorie": "Snack'n Share",
+   "naam": "Fried Chicken",
+   "categorie": "Bites",
    "prijs": 5.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad226399baa4_fried-chicken.png-c.webp"
   },
   {
    "id": "956",
-   "naam": "CAULI WINGS",
-   "categorie": "Snack'n Share",
+   "naam": "Cauli Wings",
+   "categorie": "Bites",
    "prijs": 3.35,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad49948b1149_cauli-wings.png-c.webp"
   },
   {
    "id": "957",
-   "naam": "CHURROS",
-   "categorie": "IJs & Shakes",
+   "naam": "Churros",
+   "categorie": "IJs en shakes",
    "prijs": 4.45,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb56c21ebc1_churros.png-c.webp"
   },
   {
    "id": "958",
-   "naam": "CHURROS MET NUTELLA®",
-   "categorie": "IJs & Shakes",
+   "naam": "Churros met Nutella®",
+   "categorie": "IJs en shakes",
    "prijs": 4.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb56da6d4c7_churros-nutella.png-c.webp"
   },
   {
    "id": "959",
-   "naam": "BUCKET CHURROS",
-   "categorie": "IJs & Shakes",
-   "prijs": 7.95,
+   "naam": "Bucket Churros",
+   "categorie": "IJs en shakes",
+   "prijs": 10.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb57048a9a0_churros-bucket.png-c.webp"
   },
   {
    "id": "960",
-   "naam": "THE PASTRAMI DOG",
+   "naam": "The Pastrami Dog",
    "categorie": "Hotdogs",
    "prijs": 11.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49aac547cb_image.png-c.webp",
@@ -1125,7 +1111,7 @@
   },
   {
    "id": "961",
-   "naam": "THE CHEESY BACON DOG",
+   "naam": "The Cheesy Bacon Dog",
    "categorie": "Hotdogs",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49b219e2f4_image.png-c.webp",
@@ -1139,7 +1125,7 @@
   },
   {
    "id": "962",
-   "naam": "THE TEX-MEX DOG",
+   "naam": "The Tex-Mex Dog",
    "categorie": "Hotdogs",
    "prijs": 11.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae4b1e265ab0_image.png-c.webp",
@@ -1153,7 +1139,7 @@
   },
   {
    "id": "963",
-   "naam": "THE BACON WRAPPED DOG",
+   "naam": "The Bacon Wrapped Dog",
    "categorie": "Hotdogs",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae4b1ca4053f_image.png-c.webp",
@@ -1167,21 +1153,21 @@
   },
   {
    "id": "967",
-   "naam": "THE ORIGINAL MAC",
+   "naam": "The Original Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp"
   },
   {
    "id": "969",
-   "naam": "DIRTY SMASH MAC",
+   "naam": "Dirty Smash Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 12.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp"
   },
   {
    "id": "973",
-   "naam": "MAC SJIEK",
+   "naam": "Mac Sjiek",
    "categorie": "Loaded mac & cheese",
    "prijs": 9.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp"
@@ -1192,6 +1178,13 @@
    "categorie": "Burgers",
    "prijs": 28.95,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6aff25d9b8599_0974_player-2-box_echte-blikjes.png-c.webp"
+  },
+  {
+   "id": "975",
+   "naam": "Monster Energy Ultra Strawberry Dreams",
+   "categorie": "Dranken",
+   "prijs": 2.95,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b0db2b1d9913_monster-ultra-strawberry-dreams-500ml.png-c.webp"
   }
  ],
  "acties": [

@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-02T17:32:41.083Z",
+ "bijgewerkt": "2026-12-03T16:42:14.816Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 150,
+ "aantal": 147,
  "gerechten": [
   {
    "id": "168",
@@ -64,7 +64,14 @@
    "naam": "Bamischijf",
    "categorie": "Snacks",
    "prijs": 2.88,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef26c2e584_large.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef26c2e584_large.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "273",
@@ -162,34 +169,69 @@
    "id": "705",
    "naam": "Bitterballen",
    "categorie": "Bites",
-   "prijs": 4.24,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f2795de093_Ontwerp_zonder_titel_(55).png-c.webp"
+   "prijs": 3.6,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f2795de093_Ontwerp_zonder_titel_(55).png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "707",
    "naam": "Kalfsvlees Croquet",
    "categorie": "Snacks",
    "prijs": 2.78,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328e35ce70f_Van_Dobben_Kalfsvlees_corquet_24010_300dpi_2000x1333px_K_NR-10212.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328e35ce70f_Van_Dobben_Kalfsvlees_corquet_24010_300dpi_2000x1333px_K_NR-10212.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "708",
    "naam": "Kipsaté Croquet",
    "categorie": "Snacks",
-   "prijs": 2.78
+   "prijs": 2.78,
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "710",
    "naam": "Draadjesvlees Croquet",
    "categorie": "Snacks",
-   "prijs": 2.78
+   "prijs": 2.78,
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "711",
    "naam": "Nasischijf",
    "categorie": "Snacks",
    "prijs": 2.88,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef27f72a99_large_(1).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef27f72a99_large_(1).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "712",
@@ -224,7 +266,14 @@
    "naam": "Pikanto",
    "categorie": "Snacks",
    "prijs": 2.78,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef3573c5af_Mora-Picanto_Zonder-BG_other_hi_res_no_badge.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef3573c5af_Mora-Picanto_Zonder-BG_other_hi_res_no_badge.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "723",
@@ -245,20 +294,41 @@
    "naam": "Pittige Bamischijf",
    "categorie": "Snacks",
    "prijs": 2.78,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a32915c4304c_Ontwerp_zonder_titel_(19).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a32915c4304c_Ontwerp_zonder_titel_(19).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "727",
    "naam": "Pittige Nasischijf",
    "categorie": "Snacks",
    "prijs": 2.78,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a32921910869_Ontwerp_zonder_titel_(20).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a32921910869_Ontwerp_zonder_titel_(20).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "728",
    "naam": "Vegetarische Croquet",
    "categorie": "Snacks",
-   "prijs": 2.78
+   "prijs": 2.78,
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Sinterklaas aanbieding",
+    "omschrijving": "Tweede snack halve prijs"
+   }
   },
   {
    "id": "749",
@@ -397,8 +467,15 @@
    "id": "799",
    "naam": "Hotwings",
    "categorie": "Bites",
-   "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/68277fa1993da_518-Family-Chicken-Hotwings-Crispy-2x25kg.png-c.webp"
+   "prijs": 3.39,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/68277fa1993da_518-Family-Chicken-Hotwings-Crispy-2x25kg.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "810",
@@ -453,29 +530,36 @@
    "id": "844",
    "naam": "Chicken Bites",
    "categorie": "Bites",
-   "prijs": 5.5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69173d5142130_Afbeelding_van_WhatsApp_op_2025-11-14_om_15.png-c.webp"
+   "prijs": 4.68,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69173d5142130_Afbeelding_van_WhatsApp_op_2025-11-14_om_15.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "846",
    "naam": "Original Smash",
    "categorie": "Burgers",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad5d7ec9_smash-stacks-sitedish.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad5d7ec9_smash-stacks-sitedish.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Tweede halve prijs",
+    "omschrijving": "Tweede halve prijs op alle Smash Burgers"
+   }
   },
   {
    "id": "848",
    "naam": "Asian BBQ Fries",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed6f4823fc_saus-asian-bbq-fries.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed6f4823fc_saus-asian-bbq-fries.png-c.webp"
   },
   {
    "id": "850",
@@ -510,112 +594,56 @@
    "naam": "Jalapeño Crunch Smash",
    "categorie": "Burgers",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad713423_jalapeno-crunch-stacks-sitedish.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad713423_jalapeno-crunch-stacks-sitedish.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Tweede halve prijs",
+    "omschrijving": "Tweede halve prijs op alle Smash Burgers"
+   }
   },
   {
    "id": "859",
    "naam": "Joppie Bacon Smash",
    "categorie": "Burgers",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad6700c8_joppie-bacon-stacks-sitedish.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad0dad6700c8_joppie-bacon-stacks-sitedish.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half",
+    "titel": "Tweede halve prijs",
+    "omschrijving": "Tweede halve prijs op alle Smash Burgers"
+   }
   },
   {
    "id": "860",
    "naam": "Sjiek de Frites",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed72855b48_saus-sjiek-de-frites.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed72855b48_saus-sjiek-de-frites.png-c.webp"
   },
   {
    "id": "861",
    "naam": "The Original",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed747bc411_saus-the-original.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
-  },
-  {
-   "id": "863",
-   "naam": "Loaded Onion Rings Cheesy Jalapeño",
-   "categorie": "Loaded onion rings",
-   "prijs": 8.03,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6989f2a7156d3_Ontwerp_zonder_titel_(22).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
-  },
-  {
-   "id": "864",
-   "naam": "Loaded Onion Rings Turkey BLT",
-   "categorie": "Loaded onion rings",
-   "prijs": 8.03,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6989f36605207_Ontwerp_zonder_titel_(23).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
-  },
-  {
-   "id": "865",
-   "naam": "Loaded Onion Rings Korean BBQ Kimchi",
-   "categorie": "Loaded onion rings",
-   "prijs": 8.03,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6989f3c2dfb8e_Ontwerp_zonder_titel_(24).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed747bc411_saus-the-original.png-c.webp"
   },
   {
    "id": "868",
    "naam": "Jalapeño Crunchy Chicken",
    "categorie": "Burgers",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1fd4354ba_Ontwerp_zonder_titel_(17).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1fd4354ba_Ontwerp_zonder_titel_(17).png-c.webp"
   },
   {
    "id": "869",
    "naam": "Pepper Chicken",
    "categorie": "Burgers",
    "prijs": 11.06,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b2107a6b2d_Ontwerp_zonder_titel_(18).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b2107a6b2d_Ontwerp_zonder_titel_(18).png-c.webp"
   },
   {
    "id": "870",
@@ -636,14 +664,7 @@
    "naam": "Crispy Kimchi Deluxe",
    "categorie": "Burgers",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698df1cf7524d_Gemini_Generated_Image_r2mb4nr2mb4nr2mb.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698df1cf7524d_Gemini_Generated_Image_r2mb4nr2mb4nr2mb.png-c.webp"
   },
   {
    "id": "873",
@@ -657,7 +678,8 @@
    "naam": "Mac Smash Stacker",
    "categorie": "Burgers",
    "prijs": 11.06,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0dc804d4_Gemini_Generated_Image_te1kwvte1kwvte1k.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0dc804d4_Gemini_Generated_Image_te1kwvte1kwvte1k.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "875",
@@ -678,14 +700,7 @@
    "naam": "Kaas Kipkorn",
    "categorie": "Snacks",
    "prijs": 2.98,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69935e38b615d_Ontwerp_zonder_titel_(60).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Tweede halve prijs",
-    "omschrijving": "Kaas Kipkorn: de tweede voor de halve prijs."
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69935e38b615d_Ontwerp_zonder_titel_(60).png-c.webp"
   },
   {
    "id": "890",
@@ -734,14 +749,7 @@
    "naam": "Dirty Fries Smash",
    "categorie": "Loaded fries",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed764e47b3_saus-dirty-fries-smash.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed764e47b3_saus-dirty-fries-smash.png-c.webp"
   },
   {
    "id": "902",
@@ -754,15 +762,15 @@
    "id": "903",
    "naam": "Vegan Borrel Box",
    "categorie": "Bites",
-   "prijs": 6.01,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a09a85740d9f_GRO_Vegan_Borrel_Box.png-c.webp"
-  },
-  {
-   "id": "904",
-   "naam": "Pickled Sunrise",
-   "categorie": "Burgers",
-   "prijs": 11.06,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a09ab42b35dc_Pickled_Sunrise_-_hero_v3.png-c.webp"
+   "prijs": 5.11,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a09a85740d9f_GRO_Vegan_Borrel_Box.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "907",
@@ -825,28 +833,14 @@
    "naam": "The Turkey Dog",
    "categorie": "Hotdogs",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33ff0d6269c_Ontwerp_zonder_titel_(21).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33ff0d6269c_Ontwerp_zonder_titel_(21).png-c.webp"
   },
   {
    "id": "918",
    "naam": "The Korean Dog",
    "categorie": "Hotdogs",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33fefe19add_Ontwerp_zonder_titel_(22).png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a33fefe19add_Ontwerp_zonder_titel_(22).png-c.webp"
   },
   {
    "id": "924",
@@ -867,42 +861,21 @@
    "naam": "Milkshake Deluxe klein",
    "categorie": "IJs en shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Tweede halve prijs",
-    "omschrijving": "Milkshake Deluxe: de tweede voor de halve prijs."
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
   },
   {
    "id": "927",
    "naam": "Milkshake Deluxe middel",
    "categorie": "IJs en shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Tweede halve prijs",
-    "omschrijving": "Milkshake Deluxe: de tweede voor de halve prijs."
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
   },
   {
    "id": "928",
    "naam": "Milkshake Deluxe groot",
    "categorie": "IJs en shakes",
    "prijs": 5.81,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Tweede halve prijs",
-    "omschrijving": "Milkshake Deluxe: de tweede voor de halve prijs."
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
   },
   {
    "id": "929",
@@ -950,22 +923,43 @@
    "id": "936",
    "naam": "Korean Corn Ribs",
    "categorie": "Bites",
-   "prijs": 5.56,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6aca4804bfdec_korean-corn-ribs.png-c.webp"
+   "prijs": 4.73,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6aca4804bfdec_korean-corn-ribs.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "939",
    "naam": "Cajun Mushroom Bites",
    "categorie": "Bites",
-   "prijs": 5.56,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acb930848c4a_cajun-mushroom-bites.png-c.webp"
+   "prijs": 4.73,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acb930848c4a_cajun-mushroom-bites.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "940",
    "naam": "Oesterzwam Bitterballen",
    "categorie": "Bites",
-   "prijs": 6.01,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acb9eabd66fc_oesterzwam-bitterballen.png-c.webp"
+   "prijs": 5.11,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acb9eabd66fc_oesterzwam-bitterballen.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "941",
@@ -1017,7 +1011,14 @@
    "id": "948",
    "naam": "Chicken Strips",
    "categorie": "Bites",
-   "prijs": 4.65
+   "prijs": 3.95,
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "949",
@@ -1064,8 +1065,15 @@
    "id": "955",
    "naam": "Fried Chicken",
    "categorie": "Bites",
-   "prijs": 6.01,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad226399baa4_fried-chicken.png-c.webp"
+   "prijs": 5.11,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad226399baa4_fried-chicken.png-c.webp",
+   "actie": {
+    "label": "15% korting",
+    "kort": "15% korting",
+    "soort": "anders",
+    "titel": "Lekker delen",
+    "omschrijving": "Lekker delen nu met 15% korting"
+   }
   },
   {
    "id": "956",
@@ -1100,56 +1108,28 @@
    "naam": "The Pastrami Dog",
    "categorie": "Hotdogs",
    "prijs": 12.07,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49aac547cb_image.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49aac547cb_image.png-c.webp"
   },
   {
    "id": "961",
    "naam": "The Cheesy Bacon Dog",
    "categorie": "Hotdogs",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49b219e2f4_image.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49b219e2f4_image.png-c.webp"
   },
   {
    "id": "962",
    "naam": "The Tex-Mex Dog",
    "categorie": "Hotdogs",
    "prijs": 12.07,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae4b1e265ab0_image.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae4b1e265ab0_image.png-c.webp"
   },
   {
    "id": "963",
    "naam": "The Bacon Wrapped Dog",
    "categorie": "Hotdogs",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae4b1ca4053f_image.png-c.webp",
-   "actie": {
-    "label": "1 kopen, 1 met 50% korting.",
-    "kort": "2e halve prijs",
-    "soort": "half",
-    "titel": "Actie",
-    "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting"
-   }
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae4b1ca4053f_image.png-c.webp"
   },
   {
    "id": "967",
@@ -1174,7 +1154,7 @@
   },
   {
    "id": "974",
-   "naam": "Player 2 Box",
+   "naam": "Smash Duo",
    "categorie": "Burgers",
    "prijs": 29.24,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6aff25d9b8599_0974_player-2-box_echte-blikjes.png-c.webp"
@@ -1185,51 +1165,59 @@
    "categorie": "Dranken",
    "prijs": 2.98,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b0db2b1d9913_monster-ultra-strawberry-dreams-500ml.png-c.webp"
+  },
+  {
+   "id": "976",
+   "naam": "BBQ Pepper Smash",
+   "categorie": "Burgers",
+   "prijs": 9.04,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b116bca104ea_bbq-pepper-smash-stacks-sitedish.png-c.webp"
   }
  ],
  "acties": [
   {
-   "titel": "Tweede halve prijs",
-   "omschrijving": "Kaas Kipkorn: de tweede voor de halve prijs.",
-   "soort": "half",
-   "doel": "product879",
+   "titel": "Lekker delen",
+   "omschrijving": "Lekker delen nu met 15% korting",
+   "soort": "anders",
+   "doel": "product799",
    "gerechten": [
-    "879"
+    "799",
+    "844",
+    "948",
+    "705",
+    "940",
+    "936",
+    "939",
+    "903",
+    "955"
+   ]
+  },
+  {
+   "titel": "Sinterklaas aanbieding",
+   "omschrijving": "Tweede snack halve prijs",
+   "soort": "half",
+   "doel": "product707",
+   "gerechten": [
+    "707",
+    "728",
+    "708",
+    "710",
+    "183",
+    "726",
+    "711",
+    "727",
+    "719"
    ]
   },
   {
    "titel": "Tweede halve prijs",
-   "omschrijving": "Milkshake Deluxe: de tweede voor de halve prijs.",
+   "omschrijving": "Tweede halve prijs op alle Smash Burgers",
    "soort": "half",
-   "doel": "product926",
+   "doel": "product846",
    "gerechten": [
-    "926",
-    "927",
-    "928"
-   ]
-  },
-  {
-   "titel": "Actie",
-   "omschrijving": "🌭HOTDOGS, LOADED FRIES, LOADED ONION RINGS + 1 met 50% korting",
-   "soort": "half",
-   "doel": "categorie82",
-   "gerechten": [
-    "917",
-    "918",
-    "960",
-    "961",
-    "962",
-    "963",
-    "868",
-    "869",
-    "872",
-    "848",
-    "860",
-    "861",
-    "901",
-    "863",
-    "864",
-    "865"
+    "846",
+    "858",
+    "859"
    ]
   }
  ]

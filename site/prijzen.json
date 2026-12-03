@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-03T16:42:14.816Z",
+ "bijgewerkt": "2026-12-03T19:50:51.683Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 147,
+ "aantal": 150,
  "gerechten": [
   {
    "id": "168",
@@ -1024,7 +1024,8 @@
    "id": "949",
    "naam": "Snackbar!",
    "categorie": "Snacks",
-   "prijs": 15.1
+   "prijs": 15.1,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b11bb6cd7238_0949_snackbar_web_1600x1200.png-c.webp"
   },
   {
    "id": "950",
@@ -1172,6 +1173,27 @@
    "categorie": "Burgers",
    "prijs": 9.04,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b116bca104ea_bbq-pepper-smash-stacks-sitedish.png-c.webp"
+  },
+  {
+   "id": "977",
+   "naam": "Smash Duo Deluxe",
+   "categorie": "Burgers",
+   "prijs": 33.97,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b11bd3df36f7_SAUS_smash-duo-deluxe_sitedish_1440x900.png-c.webp"
+  },
+  {
+   "id": "978",
+   "naam": "Hotdog Duo",
+   "categorie": "Hotdogs",
+   "prijs": 29.24,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b11bd611a9e7_SAUS_hotdog-duo_sitedish_1440x900.png-c.webp"
+  },
+  {
+   "id": "979",
+   "naam": "Snackbar! Deluxe",
+   "categorie": "Snacks",
+   "prijs": 23.45,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b11bd818111b_SAUS_snackbar-deluxe_sitedish_1440x900.png-c.webp"
   }
  ],
  "acties": [

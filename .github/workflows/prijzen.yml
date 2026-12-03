@@ -1,8 +1,9 @@
 name: Prijzen ophalen
 
 on:
+  # Elk kwartier, buiten de drukke hele en halve uren. GitHub slaat geplande runs vaak over (op elk uur eind november 1 à 2 per dag).
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   # Ook direct draaien na een wijziging in het script of deze taak, zodat die meteen op Pages staat.
   # De commit Prijzen bijgewerkt van de taak zelf start geen nieuwe run (GITHUB_TOKEN).

@@ -4,7 +4,7 @@ import assert from "node:assert/strict"
 import { leesGerechten, leesActies, opgeschoond } from "./bestelsite.mjs"
 
 const balk = (doel, titel, tekst) => `<div class="col-lg-12"> <div class="message banner-overlay-wrapper jumpto theme" data-jumptarget="${doel}"> <svg></svg> <section> <header> <h4>${titel}</h4> </header> <p> ${tekst} </p> </section> </div> </div>`
-const gerecht = (id, naam, categorie, prijs, { label, uit, foto = true } = {}) => `<div class="dish " data-productId="${id}" data-productNaam="${naam}" data-productCategorie="${categorie}" data-prijs="${prijs}"> <div class="card "> ${foto ? `<picture> <source type="image/webp" srcset="//cdn.sitedish.nl/test/${id}.png-c.webp"> <img src="https://cdn.sitedish.nl/test/${id}.png" alt="${naam}" class="img-fluid"> </picture>` : ""} <section> <header> <div class="product-header"> <h3>${naam}</h3> </div> </header> <nav> <button ${uit ? "disabled " : ""}class="button theme price ${uit ? "sold-out " : ""}small${uit ? "" : " add"}">€ ${prijs}</button>${uit ? " <span>Uitverkocht</span>" : ""} </nav> ${label ? `<div class="promo-banner promo-banner-text-green"> ${label} </div>` : ""} </section> </div> </div>`
+const gerecht = (id, naam, categorie, prijs, { label, uit, foto = true, oud } = {}) => `<div class="dish " data-productId="${id}" data-productNaam="${naam}" data-productCategorie="${categorie}" data-prijs="${prijs}"> <div class="card "> ${foto ? `<picture> <source type="image/webp" srcset="//cdn.sitedish.nl/test/${id}.png-c.webp"> <img src="https://cdn.sitedish.nl/test/${id}.png" alt="${naam}" class="img-fluid"> </picture>` : ""} <section> <header> <div class="product-header"> <h3>${naam}</h3> </div> </header> <nav> <button ${uit ? "disabled " : ""}class="button theme price ${uit ? "sold-out " : ""}small${uit ? "" : " add"}">€ ${prijs}</button>${uit ? " <span>Uitverkocht</span>" : ""}${oud ? ` <span class="previous-price line-through">€ &nbsp;${oud}</span>` : ""} </nav> ${label ? `<div class="promo-banner promo-banner-text-green"> ${label} </div>` : ""} </section> </div> </div>`
 
 const html = `<style>.banner-overlay-wrapper { display: block }</style>`
     + balk("product967", "1+1 gratis: loaded mac &amp; cheese", "Bestel een Dirty Smash Mac of The Original Mac en krijg dezelfde gratis.")
@@ -53,5 +53,36 @@ assert.equal(per[868].actie.titel, "Actie", "enige brede actie van dezelfde soor
 assert.deepEqual(acties[0].gerechten.sort(), ["967", "969"])
 assert.deepEqual(acties[1].gerechten, ["926"])
 assert.deepEqual(acties[2].gerechten.sort(), ["861", "868", "917", "962"])
+
+// Acties zoals op 3 december 2026: balken die naar één product springen, labels op meer gerechten
+// in dezelfde categorie, en een korting zonder label (alleen een doorgestreepte prijs)
+const html2 = balk("product799", "Lekker delen", "nu met 15% korting")
+    + balk("product707", "Sinterklaas aanbieding", "Tweede snack halve prijs")
+    + balk("product846", "Tweede halve prijs", "op alle Smash Burgers")
+    + `<section id="categorie80">`
+    + gerecht(846, "Original Smash", "Burgers", 9.04, { label: "1 kopen, 1 met 50% korting." })
+    + gerecht(858, "Jalape&#241;o Crunch Smash", "Burgers", 9.04, { label: "1 kopen, 1 met 50% korting." })
+    + gerecht(868, "Jalape&#241;o Crunchy Chicken", "Burgers", 9.04)
+    + `</section><section id="categorie84">`
+    + gerecht(799, "Hotwings", "Bites", 3.39, { oud: "3.99" })
+    + gerecht(701, "Kipnuggets", "Bites", 2.98)
+    + `</section><section id="categorie88">`
+    + gerecht(707, "Kalfsvlees Croquet", "Snacks", 2.78, { label: "1 kopen, 1 met 50% korting." })
+    + gerecht(183, "Bamischijf", "Snacks", 2.98, { label: "1 kopen, 1 met 50% korting." })
+    + gerecht(179, "Frikandel", "Snacks", 2.22)
+    + `</section>`
+
+const ruw2 = leesGerechten(html2)
+const acties2 = leesActies(html2, ruw2)
+const per2 = Object.fromEntries(opgeschoond(ruw2).map(g => [g.id, g]))
+
+assert.deepEqual(acties2.map(b => b.omschrijving), ["Lekker delen nu met 15% korting", "Tweede snack halve prijs", "Tweede halve prijs op alle Smash Burgers"], "titel ervoor als de omschrijving erop doorloopt")
+assert.deepEqual(per2[799].actie, { label: "15% korting", kort: "15% korting", soort: "anders", titel: "Lekker delen", omschrijving: "Lekker delen nu met 15% korting" }, "korting zonder label")
+assert.deepEqual(acties2[0].gerechten, ["799"])
+assert.deepEqual(acties2[1].gerechten, ["707", "183"], "snacks in de categorie van het doelgerecht")
+assert.deepEqual(acties2[2].gerechten, ["846", "858"])
+assert.equal(per2[868].actie, undefined)
+assert.equal(per2[701].actie, undefined)
+assert.equal(per2[179].actie, undefined)
 
 console.log("bestelsite.mjs: alle controles goed")

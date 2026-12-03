@@ -77,20 +77,34 @@ function absoluut(adres, basis) {
     try { return new URL(adres, basis).href } catch { return adres }
 }
 
+// Korting zonder actielabel: SiteDish toont dan alleen de oude prijs doorgestreept (span.previous-price).
+// Geeft bijvoorbeeld "15% korting", of null als er geen lagere prijs is.
+function kortingZonderLabel(blok, prijs) {
+    const oud = (blok.match(/<span class="[^"]*\bprevious-price\b[^"]*">([\s\S]*?)<\/span>/) || [])[1]
+    const bedrag = Number(((oud || "").match(/\d+(?:[.,]\d+)?/) || [""])[0].replace(",", "."))
+    if (!(prijs > 0) || !(bedrag > prijs)) return null
+    return `${Math.round((bedrag - prijs) / bedrag * 100)}% korting`
+}
+
 // Voegt foto, uitverkocht en actie toe aan de gerechten en geeft de lijst met acties terug.
 // Gaat hier iets mis, dan blijven de prijzen gewoon staan (de aanroeper vangt de fout op).
 export function leesActies(html, gerechten, basis = "https://bestellen.bijsaus.nl/") {
     // Ankers van de categorieën (id="categorie82"), om een gerecht aan zijn categorie te koppelen
     const secties = [...html.matchAll(/id="(categorie\d+)"/g)].map(m => ({ id: m[1], index: m.index }))
 
-    // Actiebalken bovenaan de bestelsite: data-jumptarget, h4 (titel) en p (omschrijving)
+    // Actiebalken bovenaan de bestelsite: data-jumptarget, h4 (titel) en p (omschrijving).
+    // Loopt de omschrijving door op de titel ("Tweede halve prijs" / "op alle Smash Burgers"), dan komt de titel ervoor.
     const acties = [...html.matchAll(/<div\b([^>]*\bbanner-overlay-wrapper\b[^>]*)>([\s\S]*?)<\/section>/g)]
         .map(m => {
             const titel = netjes(tekst((m[2].match(/<h4(?:\s[^>]*)?>([\s\S]*?)<\/h4>/) || [])[1] || ""))
-            const omschrijving = netjes(tekst((m[2].match(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/) || [])[1] || ""))
-            return { titel, omschrijving, soort: soort(`${titel} ${omschrijving}`), doel: attributen(m[1])["data-jumptarget"] || null, gerechten: [] }
+            const p = netjes(tekst((m[2].match(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/) || [])[1] || ""))
+            const omschrijving = titel && /^\p{Ll}/u.test(p) ? `${titel} ${p}` : p
+            return { titel, omschrijving, soort: soort(`${titel} ${p}`), doel: attributen(m[1])["data-jumptarget"] || null, gerechten: [] }
         })
         .filter(b => b.titel || b.omschrijving)
+
+    // Categorie per product, om een gerecht te koppelen aan een balk die naar een ander gerecht in dezelfde categorie springt
+    const categorieVan = new Map(gerechten.map(x => [`product${x.id}`, x.categorie]))
 
     for (const g of gerechten) {
         const blok = g._blok
@@ -98,8 +112,8 @@ export function leesActies(html, gerechten, basis = "https://bestellen.bijsaus.n
         if (foto) g.foto = absoluut(decodeer(foto), basis)
         if (/<button[^>]*class="[^"]*\bsold-out\b/.test(blok)) g.uitverkocht = true
         const label = (blok.match(/<div class="promo-banner[^"]*">([\s\S]*?)<\/div>/) || [])[1]
-        if (!label) continue
-        const labelTekst = netjes(tekst(label))
+        const labelTekst = label ? netjes(tekst(label)) : kortingZonderLabel(blok, g.prijs)
+        if (!labelTekst) continue
         const s = soort(labelTekst)
         g.actie = { label: labelTekst, kort: kort(labelTekst, s), soort: s }
 
@@ -116,6 +130,7 @@ export function leesActies(html, gerechten, basis = "https://bestellen.bijsaus.n
             if (tweeWoorden && t.includes(` ${tweeWoorden} `)) return 3
             if (sectie && b.doel === sectie.id) return 2
             if (g.categorie && t.includes(` ${sleutel(g.categorie)} `)) return 2
+            if (g.categorie && categorieVan.get(b.doel) === g.categorie) return 2
             return 0
         }
         const kandidaten = acties.filter(b => b.soort === s)

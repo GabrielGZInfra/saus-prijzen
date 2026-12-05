@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T08:32:05.162Z",
+ "bijgewerkt": "2026-12-05T17:27:38.214Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 150,
  "gerechten": [
@@ -128,7 +128,8 @@
    "naam": "Souflesse Kaas",
    "categorie": "Snacks",
    "prijs": 2.78,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328ce30c48e_Souflesse_Kaas_1065_300dpi_2000x1333px_K_NR-10137.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328ce30c48e_Souflesse_Kaas_1065_300dpi_2000x1333px_K_NR-10137.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "698",
@@ -678,8 +679,7 @@
    "naam": "Mac Smash Stacker",
    "categorie": "Burgers",
    "prijs": 11.06,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0dc804d4_Gemini_Generated_Image_te1kwvte1kwvte1k.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698ef0dc804d4_Gemini_Generated_Image_te1kwvte1kwvte1k.png-c.webp"
   },
   {
    "id": "875",
@@ -1137,24 +1137,21 @@
    "naam": "The Original Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp"
   },
   {
    "id": "969",
    "naam": "Dirty Smash Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp"
   },
   {
    "id": "973",
    "naam": "Mac Sjiek",
    "categorie": "Loaded mac & cheese",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp"
   },
   {
    "id": "974",

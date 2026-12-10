@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-09T00:16:35.058Z",
+ "bijgewerkt": "2026-12-10T01:47:12.522Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 150,
+ "aantal": 146,
  "gerechten": [
   {
    "id": "168",
@@ -91,7 +91,7 @@
   {
    "id": "314",
    "naam": "Catamaran",
-   "categorie": "Loaded plates",
+   "categorie": "Loaded fries",
    "prijs": 8.03,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a20fa0202f_Ontwerp_zonder_titel_(27).png-c.webp"
   },
@@ -128,8 +128,7 @@
    "naam": "Souflesse Kaas",
    "categorie": "Snacks",
    "prijs": 2.78,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328ce30c48e_Souflesse_Kaas_1065_300dpi_2000x1333px_K_NR-10137.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a328ce30c48e_Souflesse_Kaas_1065_300dpi_2000x1333px_K_NR-10137.png-c.webp"
   },
   {
    "id": "698",
@@ -570,27 +569,6 @@
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1cbe33595_Gemini_Generated_Image_p7jh0mp7jh0mp7jh.png-c.webp"
   },
   {
-   "id": "855",
-   "naam": "Schnitzel Warme Saus",
-   "categorie": "Loaded plates",
-   "prijs": 15.1,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a217251579_Ontwerp_zonder_titel_(30).png-c.webp"
-  },
-  {
-   "id": "856",
-   "naam": "Schnitzel Buitengooier",
-   "categorie": "Loaded plates",
-   "prijs": 15.1,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a212857a9b_Ontwerp_zonder_titel_(25).png-c.webp"
-  },
-  {
-   "id": "857",
-   "naam": "Houthakkerschnitzel",
-   "categorie": "Loaded plates",
-   "prijs": 15.1,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a211e845df_Ontwerp_zonder_titel_(26).png-c.webp"
-  },
-  {
    "id": "858",
    "naam": "Jalapeño Crunch Smash",
    "categorie": "Burgers",
@@ -778,13 +756,6 @@
    "categorie": "Dranken",
    "prijs": 2.98,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a117850a6a15_default.png-c.webp"
-  },
-  {
-   "id": "908",
-   "naam": "Elite Minisnack XL",
-   "categorie": "Bites",
-   "prijs": 7.02,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a11799ddd0f8_large_(1).png-c.webp"
   },
   {
    "id": "909",

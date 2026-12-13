@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T06:21:22.993Z",
+ "bijgewerkt": "2026-12-13T21:58:15.780Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 146,
  "gerechten": [
@@ -142,14 +142,16 @@
    "naam": "Twister Fries",
    "categorie": "Patat",
    "prijs": 3.79,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698da1b83e5c2_Gemini_Generated_Image_38flo438flo438fl.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698da1b83e5c2_Gemini_Generated_Image_38flo438flo438fl.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "700",
    "naam": "Aardappelschijfjes",
    "categorie": "Patat",
    "prijs": 3.79,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698da24547a45_Gemini_Generated_Image_bodz00bodz00bodz.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698da24547a45_Gemini_Generated_Image_bodz00bodz00bodz.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "701",
@@ -566,7 +568,8 @@
    "naam": "Vegan Smash Burger",
    "categorie": "Burgers",
    "prijs": 9.04,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1cbe33595_Gemini_Generated_Image_p7jh0mp7jh0mp7jh.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1cbe33595_Gemini_Generated_Image_p7jh0mp7jh0mp7jh.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "858",
@@ -1052,7 +1055,8 @@
    "naam": "Cauli Wings",
    "categorie": "Bites",
    "prijs": 3.38,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad49948b1149_cauli-wings.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ad49948b1149_cauli-wings.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "957",

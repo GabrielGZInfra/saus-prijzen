@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T03:06:24.264Z",
+ "bijgewerkt": "2026-12-16T14:12:59.637Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 145,
  "gerechten": [
@@ -78,8 +78,7 @@
    "naam": "Brandermayonaise",
    "categorie": "Sauzen",
    "prijs": 1.11,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebe63a3a6e_11_brandermayo.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/624ebe63a3a6e_11_brandermayo.png-c.webp"
   },
   {
    "id": "314",
@@ -267,7 +266,8 @@
    "naam": "Satay",
    "categorie": "Subs",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac65658e8644_satay.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac65658e8644_satay.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "766",
@@ -555,7 +555,8 @@
    "naam": "Chopped Cheese",
    "categorie": "Subs",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac655f807d95_chopped-cheese.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac655f807d95_chopped-cheese.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "877",
@@ -625,7 +626,8 @@
    "naam": "Pastrami Cheese Steak",
    "categorie": "Subs",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac6562aea150_pastrami-cheese-steak.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac6562aea150_pastrami-cheese-steak.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "903",
@@ -765,7 +767,8 @@
    "naam": "Tori Katsu Sub Sando",
    "categorie": "Subs",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac66f8f071d6_tori-katsu-sub-sando.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac66f8f071d6_tori-katsu-sub-sando.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "936",
@@ -951,21 +954,24 @@
    "naam": "The Original Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "969",
    "naam": "Dirty Smash Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "973",
    "naam": "Mac Sjiek",
    "categorie": "Loaded mac & cheese",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "974",

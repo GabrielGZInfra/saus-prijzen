@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-18T15:41:49.140Z",
+ "bijgewerkt": "2026-12-18T23:44:43.499Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 145,
+ "aantal": 147,
  "gerechten": [
   {
    "id": "168",
@@ -159,7 +159,7 @@
   },
   {
    "id": "705",
-   "naam": "Bitterballen",
+   "naam": "Draadjesvlees Bitterbal",
    "categorie": "Bites",
    "prijs": 4.24,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698f2795de093_Ontwerp_zonder_titel_(55).png-c.webp"
@@ -1018,6 +1018,20 @@
     "titel": "1+1 gratis: Vegan Kimchi Burger",
     "omschrijving": "Op = op. Koop een Vegan Kimchi Burger en krijg er een gratis bij."
    }
+  },
+  {
+   "id": "981",
+   "naam": "Dr Pepper",
+   "categorie": "Frisdranken",
+   "prijs": 2.37,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b255f2beffa7_dr-pepper-330ml.png-c.webp"
+  },
+  {
+   "id": "982",
+   "naam": "Dr Pepper Vanilla Float",
+   "categorie": "Frisdranken",
+   "prijs": 2.37,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b255f314d27a_dr-pepper-vanilla-float-330ml.png-c.webp"
   }
  ],
  "acties": [

@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-21T09:46:25.648Z",
+ "bijgewerkt": "2026-12-21T19:30:34.758Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 150,
+ "aantal": 151,
  "gerechten": [
   {
    "id": "168",
@@ -1050,6 +1050,12 @@
    "naam": "Garlic Chicken Sub",
    "categorie": "Subs",
    "prijs": 10.05
+  },
+  {
+   "id": "986",
+   "naam": "Mac Duo 1+1",
+   "categorie": "Loaded mac & cheese",
+   "prijs": 9.95
   }
  ],
  "acties": [

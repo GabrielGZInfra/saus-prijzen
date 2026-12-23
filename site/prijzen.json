@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-23T14:59:14.637Z",
+ "bijgewerkt": "2026-12-23T20:33:40.193Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 151,
+ "aantal": 153,
  "gerechten": [
   {
    "id": "168",
@@ -471,7 +471,7 @@
   },
   {
    "id": "850",
-   "naam": "Vegan Smash Burger",
+   "naam": "Vegan Smashburger",
    "categorie": "Burgers",
    "prijs": 9.04,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698b1cbe33595_Gemini_Generated_Image_p7jh0mp7jh0mp7jh.png-c.webp"
@@ -1055,7 +1055,21 @@
    "id": "986",
    "naam": "Mac Duo 1+1",
    "categorie": "Loaded mac & cheese",
-   "prijs": 9.95
+   "prijs": 10.05
+  },
+  {
+   "id": "987",
+   "naam": "Minute Maid Orange Nectar",
+   "categorie": "Frisdranken",
+   "prijs": 2.37,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b2c10061994b_minute-maid-orange.png-c.webp"
+  },
+  {
+   "id": "988",
+   "naam": "Minute Maid Apple Nectar",
+   "categorie": "Frisdranken",
+   "prijs": 2.37,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b2c100699410_minute-maid-apple.png-c.webp"
   }
  ],
  "acties": [

@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-28T02:02:11.985Z",
+ "bijgewerkt": "2026-12-28T20:23:11.316Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 153,
+ "aantal": 152,
  "gerechten": [
   {
    "id": "168",
@@ -175,13 +175,15 @@
    "id": "708",
    "naam": "Kipsaté Croquet",
    "categorie": "Snacks",
-   "prijs": 2.78
+   "prijs": 2.78,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325d757da42_0708_kipsate-croquet-vandobben_2026-12-28.png-c.webp"
   },
   {
    "id": "710",
    "naam": "Draadjesvlees Croquet",
    "categorie": "Snacks",
-   "prijs": 2.78
+   "prijs": 2.78,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325b861f6d6_710.png-c.webp"
   },
   {
    "id": "711",
@@ -257,7 +259,8 @@
    "id": "728",
    "naam": "Vegetarische Croquet",
    "categorie": "Snacks",
-   "prijs": 2.78
+   "prijs": 2.78,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325b4e09cea_728.png-c.webp"
   },
   {
    "id": "749",
@@ -572,42 +575,48 @@
    "naam": "American Cookie Classic",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "891",
    "naam": "American Cookie Double Chocolate",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "892",
    "naam": "Sundae",
    "categorie": "IJs & Shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "895",
    "naam": "Milkshake klein",
    "categorie": "IJs & Shakes",
    "prijs": 3.28,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "896",
    "naam": "Milkshake middel",
    "categorie": "IJs & Shakes",
    "prijs": 4.29,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "897",
    "naam": "Milkshake groot",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "901",
@@ -712,28 +721,32 @@
    "naam": "Milkshake Deluxe klein",
    "categorie": "IJs & Shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "927",
    "naam": "Milkshake Deluxe middel",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "928",
    "naam": "Milkshake Deluxe groot",
    "categorie": "IJs & Shakes",
    "prijs": 5.81,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "930",
    "naam": "Sundae met Nutella®",
    "categorie": "IJs & Shakes",
    "prijs": 4.55,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "932",
@@ -789,52 +802,60 @@
    "naam": "Razzle",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "942",
    "naam": "Beker IJs klein",
    "categorie": "IJs & Shakes",
    "prijs": 4.49,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "943",
    "naam": "Beker IJs middel",
    "categorie": "IJs & Shakes",
    "prijs": 5.5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "944",
    "naam": "Beker IJs groot",
    "categorie": "IJs & Shakes",
    "prijs": 6.51,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "945",
    "naam": "Patat klein",
    "categorie": "Patat",
-   "prijs": 2.63
+   "prijs": 2.63,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325afb560bb_945.png-c.webp"
   },
   {
    "id": "946",
    "naam": "Patat Speciaal",
    "categorie": "Patat",
-   "prijs": 3.64
+   "prijs": 3.64,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325b16222c6_946.png-c.webp"
   },
   {
    "id": "947",
    "naam": "Patat Oorlog",
    "categorie": "Patat",
-   "prijs": 3.64
+   "prijs": 3.64,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325b357657b_947.png-c.webp"
   },
   {
    "id": "948",
    "naam": "Chicken Strips",
    "categorie": "Bites",
-   "prijs": 4.65
+   "prijs": 4.65,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325ad29533a_948.png-c.webp"
   },
   {
    "id": "949",
@@ -912,7 +933,8 @@
    "naam": "Bucket Churros",
    "categorie": "IJs & Shakes",
    "prijs": 11.06,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb57048a9a0_churros-bucket.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb57048a9a0_churros-bucket.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "960",
@@ -1037,25 +1059,22 @@
    "id": "983",
    "naam": "Knoflooksaus",
    "categorie": "Sauzen",
-   "prijs": 1.11
+   "prijs": 1.11,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325a7a11fbe_983.png-c.webp"
   },
   {
    "id": "984",
    "naam": "Garlic Chicken Fries",
    "categorie": "Loaded fries",
-   "prijs": 10.05
+   "prijs": 10.05,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325a8c9d814_984.png-c.webp"
   },
   {
    "id": "985",
    "naam": "Garlic Chicken Sub",
    "categorie": "Subs",
-   "prijs": 10.05
-  },
-  {
-   "id": "986",
-   "naam": "Mac Duo 1+1",
-   "categorie": "Loaded mac & cheese",
-   "prijs": 10.05
+   "prijs": 10.05,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325ab769a34_985.png-c.webp"
   },
   {
    "id": "987",

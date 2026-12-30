@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-30T15:00:28.088Z",
+ "bijgewerkt": "2026-12-30T21:13:23.247Z",
  "bron": "https://www.anytymeveldwijk.nl/",
- "aantal": 152,
+ "aantal": 153,
  "gerechten": [
   {
    "id": "168",
@@ -85,7 +85,8 @@
    "naam": "Catamaran",
    "categorie": "Loaded fries",
    "prijs": 8.03,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a20fa0202f_Ontwerp_zonder_titel_(27).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/698a20fa0202f_Ontwerp_zonder_titel_(27).png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "494",
@@ -470,7 +471,8 @@
    "naam": "Asian BBQ Fries",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed6f4823fc_saus-asian-bbq-fries.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed6f4823fc_saus-asian-bbq-fries.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "850",
@@ -498,14 +500,16 @@
    "naam": "Sjiek de Frites",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed72855b48_saus-sjiek-de-frites.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed72855b48_saus-sjiek-de-frites.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "861",
    "naam": "The Original",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed747bc411_saus-the-original.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed747bc411_saus-the-original.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "868",
@@ -620,7 +624,8 @@
    "naam": "Dirty Fries Smash",
    "categorie": "Loaded fries",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed764e47b3_saus-dirty-fries-smash.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afed764e47b3_saus-dirty-fries-smash.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "902",
@@ -960,21 +965,24 @@
    "naam": "The Original Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5ee72cc694_the-original-mac.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "969",
    "naam": "Dirty Smash Mac",
    "categorie": "Loaded mac & cheese",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6af5d6b6df7dd_dirty-smash-mac.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "973",
    "naam": "Mac Sjiek",
    "categorie": "Loaded mac & cheese",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6afedb5f4431e_saus-mac-sjiek.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "974",
@@ -1058,7 +1066,8 @@
    "naam": "Garlic Chicken Fries",
    "categorie": "Loaded fries",
    "prijs": 10.05,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325a8c9d814_984.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b325a8c9d814_984.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "985",
@@ -1080,6 +1089,13 @@
    "categorie": "Frisdranken",
    "prijs": 2.37,
    "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b2c100699410_minute-maid-apple.png-c.webp"
+  },
+  {
+   "id": "989",
+   "naam": "Gezinszak Deal",
+   "categorie": "Patat",
+   "prijs": 14.95,
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b353819f1eb2_gezinszak-deal.png-c.webp"
   }
  ],
  "acties": [

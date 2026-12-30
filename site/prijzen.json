@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T00:22:27.265Z",
+ "bijgewerkt": "2026-12-30T15:00:28.088Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 152,
  "gerechten": [
@@ -575,24 +575,21 @@
    "naam": "American Cookie Classic",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp"
   },
   {
    "id": "891",
    "naam": "American Cookie Double Chocolate",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp"
   },
   {
    "id": "892",
    "naam": "Sundae",
    "categorie": "IJs & Shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp"
   },
   {
    "id": "895",
@@ -745,8 +742,7 @@
    "naam": "Sundae met Nutella®",
    "categorie": "IJs & Shakes",
    "prijs": 4.55,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp"
   },
   {
    "id": "932",
@@ -802,32 +798,28 @@
    "naam": "Razzle",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp"
   },
   {
    "id": "942",
    "naam": "Beker IJs klein",
    "categorie": "IJs & Shakes",
    "prijs": 4.49,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp"
   },
   {
    "id": "943",
    "naam": "Beker IJs middel",
    "categorie": "IJs & Shakes",
    "prijs": 5.5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp"
   },
   {
    "id": "944",
    "naam": "Beker IJs groot",
    "categorie": "IJs & Shakes",
    "prijs": 6.51,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp"
   },
   {
    "id": "945",
@@ -933,8 +925,7 @@
    "naam": "Bucket Churros",
    "categorie": "IJs & Shakes",
    "prijs": 11.06,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb57048a9a0_churros-bucket.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6adb57048a9a0_churros-bucket.png-c.webp"
   },
   {
    "id": "960",

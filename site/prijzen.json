@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T21:13:23.247Z",
+ "bijgewerkt": "2026-12-31T16:49:16.432Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 153,
  "gerechten": [
@@ -600,24 +600,21 @@
    "naam": "Milkshake klein",
    "categorie": "IJs & Shakes",
    "prijs": 3.28,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp"
   },
   {
    "id": "896",
    "naam": "Milkshake middel",
    "categorie": "IJs & Shakes",
    "prijs": 4.29,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp"
   },
   {
    "id": "897",
    "naam": "Milkshake groot",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp"
   },
   {
    "id": "901",
@@ -723,24 +720,21 @@
    "naam": "Milkshake Deluxe klein",
    "categorie": "IJs & Shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
   },
   {
    "id": "927",
    "naam": "Milkshake Deluxe middel",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
   },
   {
    "id": "928",
    "naam": "Milkshake Deluxe groot",
    "categorie": "IJs & Shakes",
    "prijs": 5.81,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
-   "uitverkocht": true
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
   },
   {
    "id": "930",

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T16:49:16.432Z",
+ "bijgewerkt": "2027-01-01T10:53:57.910Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 153,
  "gerechten": [
@@ -579,42 +579,72 @@
    "naam": "American Cookie Classic",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70e12c5cb_Ontwerp_zonder_titel_(7).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "891",
    "naam": "American Cookie Double Chocolate",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70f15d608_Ontwerp_zonder_titel_(8).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "892",
    "naam": "Sundae",
    "categorie": "IJs & Shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef70c5cff92_Sundae.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "895",
    "naam": "Milkshake klein",
    "categorie": "IJs & Shakes",
    "prijs": 3.28,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef712055826_Ontwerp_zonder_titel_(11).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "896",
    "naam": "Milkshake middel",
    "categorie": "IJs & Shakes",
    "prijs": 4.29,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef711406785_Ontwerp_zonder_titel_(10).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "897",
    "naam": "Milkshake groot",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/69ef71094832a_Ontwerp_zonder_titel_(9).png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "901",
@@ -720,28 +750,48 @@
    "naam": "Milkshake Deluxe klein",
    "categorie": "IJs & Shakes",
    "prijs": 3.99,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f239777015_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "927",
    "naam": "Milkshake Deluxe middel",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f23e253a6e_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "928",
    "naam": "Milkshake Deluxe groot",
    "categorie": "IJs & Shakes",
    "prijs": 5.81,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a6f2428ae1d9_WhatsApp_Image_2026-04-24_at_16.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "930",
    "naam": "Sundae met Nutella®",
    "categorie": "IJs & Shakes",
    "prijs": 4.55,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6a7f01bedb1d7_sundae-met-nutella-720x450.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "932",
@@ -797,28 +847,48 @@
    "naam": "Razzle",
    "categorie": "IJs & Shakes",
    "prijs": 5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acc8f3ddca4a_razzle-kitkat.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "942",
    "naam": "Beker IJs klein",
    "categorie": "IJs & Shakes",
    "prijs": 4.49,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb15806ad1_beker-ijs.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "943",
    "naam": "Beker IJs middel",
    "categorie": "IJs & Shakes",
    "prijs": 5.5,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb4d3d82ca_beker-ijs.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "944",
    "naam": "Beker IJs groot",
    "categorie": "IJs & Shakes",
    "prijs": 6.51,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6acfb28cdb167_beker-ijs.png-c.webp",
+   "actie": {
+    "label": "1 kopen, 1 met 50% korting.",
+    "kort": "2e halve prijs",
+    "soort": "half"
+   }
   },
   {
    "id": "945",
@@ -1089,10 +1159,17 @@
    "naam": "Gezinszak Deal",
    "categorie": "Patat",
    "prijs": 14.95,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b353819f1eb2_gezinszak-deal.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6b37833105aec_gezinszak-deal.png-c.webp"
   }
  ],
  "acties": [
+  {
+   "titel": "Tweede halve prijs: ijs & milkshakes",
+   "omschrijving": "Koop een ijsje of milkshake en krijg dezelfde erbij voor de halve prijs.",
+   "soort": "half",
+   "doel": "product882",
+   "gerechten": []
+  },
   {
    "titel": "1+1 gratis: Vegan Kimchi Burger",
    "omschrijving": "Op = op. Koop een Vegan Kimchi Burger en krijg er een gratis bij.",

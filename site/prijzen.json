@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T10:53:57.910Z",
+ "bijgewerkt": "2027-01-01T18:48:55.803Z",
  "bron": "https://www.anytymeveldwijk.nl/",
  "aantal": 153,
  "gerechten": [
@@ -659,7 +659,8 @@
    "naam": "Pastrami Cheese Steak",
    "categorie": "Subs",
    "prijs": 13.08,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac6562aea150_pastrami-cheese-steak.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ac6562aea150_pastrami-cheese-steak.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "903",
@@ -1001,7 +1002,8 @@
    "naam": "The Pastrami Dog",
    "categorie": "Hotdogs",
    "prijs": 12.07,
-   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49aac547cb_image.png-c.webp"
+   "foto": "https://cdn.sitedish.nl/bestellen.bijsaus.nl/img/gerechten/6ae49aac547cb_image.png-c.webp",
+   "uitverkocht": true
   },
   {
    "id": "961",
